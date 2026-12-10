@@ -22,7 +22,3 @@ My former Zhihu column 《古白话说时事》 :
 - [12.紫禁城大开门限，李娘子悔穿布衣](essays/知乎12.紫禁城大开门限，李娘子悔穿布衣.md)  
 
 The account was banned following the “故宫大G” incident, so updates were discontinued.
-hello
-hello
-hello
-hello
